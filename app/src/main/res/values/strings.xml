@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Valentine Build</string>
+    <string name="accessibility_description">Monitors clipboard changes to sync text to your laptop over Wi-Fi Direct</string>
+</resources>
+
